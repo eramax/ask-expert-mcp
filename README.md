@@ -11,6 +11,22 @@ npm run build
 npm start
 ```
 
+## Install With `npx`
+
+You can run the packaged CLI directly with `npx` without cloning the repo first:
+
+```bash
+npx --yes ask-expert-mcp
+```
+
+If you need a custom config path, set `ASK_EXPERT_CONFIG`:
+
+```bash
+ASK_EXPERT_CONFIG=/absolute/path/to/ask-expert.config.json npx --yes ask-expert-mcp
+```
+
+The server still expects a local `ask-expert.config.json` or `ASK_EXPERT_CONFIG` pointing to one.
+
 ## Scripts
 
 - `npm run build` - compile TypeScript to `dist/`
