@@ -1,0 +1,4 @@
+node_modules
+dist
+ask-expert.config.json
+*.tsbuildinfo
