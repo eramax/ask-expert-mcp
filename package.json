@@ -16,6 +16,7 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
     "dev": "tsx watch src/index.ts",
+    "ask-expert": "node scripts/ask-expert.mjs",
     "test": "node --import tsx --test",
     "typecheck": "tsc --noEmit -p tsconfig.test.json",
     "prepublishOnly": "npm run build"
