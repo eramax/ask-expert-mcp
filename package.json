@@ -9,6 +9,7 @@
   },
   "files": [
     "dist/",
+    "scripts/ask-expert.mjs",
     "ask-expert.config.example.json",
     "README.md"
   ],
